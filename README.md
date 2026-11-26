@@ -158,3 +158,8 @@ Software is a craft of continuous iteration. I’m deepening my practice in full
 **[Explore my portfolio](https://palmid3v.vercel.app/) · [Browse my repositories](https://github.com/palmid3v?tab=repositories)**
 
 </div>
+
+
+## 📚 Documentation status · 2026-11-26
+
+See [DOCUMENTATION-STATUS-2026-11-26.md](docs/DOCUMENTATION-STATUS-2026-11-26.md) for the latest documented scope and review boundaries.
